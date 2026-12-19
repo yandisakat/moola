@@ -1,0 +1,153 @@
+/*
+ * Moola design tokens. Dusk (dark) is the default; Dawn is the light companion.
+ * Theme follows the OS unless the user picks one (html[data-theme]).
+ * Status colours are green / amber / soft red, never red backgrounds (spec §6).
+ */
+:root {
+  --font-body: 'Figtree', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-brand: 'Caprasimo', Georgia, serif;
+
+  --radius-lg: 28px;
+  --radius-md: 20px;
+  --radius-sm: 14px;
+  --pill: 999px;
+  --gutter: 20px;
+  --tap: 44px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Dusk: default, and the dark theme */
+:root,
+:root[data-theme='dusk'] {
+  color-scheme: dark;
+  --color-bg: #16131d;
+  --depth: #1d1926;
+  --color-surface: #231e2e;
+  --color-raised: #2b2538;
+  --color-text: #f4ede4;
+  --muted: #b3a9bd;
+  --color-divider: #3a3347;
+  --rule: #2f2a3b;
+  --track: #3a3347;
+  --edge: inset 0 0 0 1px rgb(255 255 255 / 0.05);
+
+  --color-accent: #f0a15e;
+  --color-accent-ink: #1b1308;
+  --tint-a: #3d2c22;
+  --ink-a: #ffc596;
+
+  --color-accent-2: #8fc3a0;
+  --color-accent-2-600: #8fc3a0;
+  --color-accent-2-400: #c7dfb0;
+  --tint-s: #22342b;
+  --ink-s: #a9dcb8;
+  --fill-s: #8fc3a0;
+
+  --fill-a: #f2c063;
+  --tint-amber: #3a2f1a;
+  --ink-amber: #f5d08a;
+
+  --fill-a2: #ef8f7d;
+  --tint-a2: #3c2426;
+  --ink-a2: #ffb2a3;
+
+  --fill-n: #a39bd9;
+  --tint-n: #2c2840;
+  --ink-n: #cdc6f5;
+
+  --plan: #a39bd9;
+  --plan-ink: #cdc6f5;
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-lg: 0 18px 40px rgb(0 0 0 / 0.45);
+}
+
+/* Dawn: light companion */
+:root[data-theme='dawn'] {
+  color-scheme: light;
+  --color-bg: #faf5ee;
+  --depth: #f3ece2;
+  --color-surface: #ffffff;
+  --color-raised: #f6efe6;
+  --color-text: #2a2230;
+  --muted: #6b6172;
+  --color-divider: #e6dccf;
+  --rule: #ece3d7;
+  --track: #ebe1d4;
+  --edge: inset 0 0 0 1px rgb(42 34 48 / 0.06);
+
+  --color-accent: #b85a1c;
+  --color-accent-ink: #ffffff;
+  --tint-a: #fbe6d4;
+  --ink-a: #8a3f0c;
+
+  --color-accent-2: #3f7d55;
+  --color-accent-2-600: #3f7d55;
+  --color-accent-2-400: #8fb86f;
+  --tint-s: #e1f0e5;
+  --ink-s: #285c3b;
+  --fill-s: #4f9467;
+
+  --fill-a: #d99a1e;
+  --tint-amber: #fbefd2;
+  --ink-amber: #7a5208;
+
+  --fill-a2: #d4604b;
+  --tint-a2: #fbe3de;
+  --ink-a2: #8f3020;
+
+  --fill-n: #6c62c4;
+  --tint-n: #ebe8fb;
+  --ink-n: #463d99;
+
+  --plan: #6c62c4;
+  --plan-ink: #463d99;
+
+  --shadow-sm: 0 1px 2px rgb(42 34 48 / 0.08);
+  --shadow-lg: 0 18px 40px rgb(42 34 48 / 0.12);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --color-bg: #faf5ee;
+    --depth: #f3ece2;
+    --color-surface: #ffffff;
+    --color-raised: #f6efe6;
+    --color-text: #2a2230;
+    --muted: #6b6172;
+    --color-divider: #e6dccf;
+    --rule: #ece3d7;
+    --track: #ebe1d4;
+    --edge: inset 0 0 0 1px rgb(42 34 48 / 0.06);
+    --color-accent: #b85a1c;
+    --color-accent-ink: #ffffff;
+    --tint-a: #fbe6d4;
+    --ink-a: #8a3f0c;
+    --color-accent-2: #3f7d55;
+    --color-accent-2-600: #3f7d55;
+    --color-accent-2-400: #8fb86f;
+    --tint-s: #e1f0e5;
+    --ink-s: #285c3b;
+    --fill-s: #4f9467;
+    --fill-a: #d99a1e;
+    --tint-amber: #fbefd2;
+    --ink-amber: #7a5208;
+    --fill-a2: #d4604b;
+    --tint-a2: #fbe3de;
+    --ink-a2: #8f3020;
+    --fill-n: #6c62c4;
+    --tint-n: #ebe8fb;
+    --ink-n: #463d99;
+    --plan: #6c62c4;
+    --plan-ink: #463d99;
+    --shadow-sm: 0 1px 2px rgb(42 34 48 / 0.08);
+    --shadow-lg: 0 18px 40px rgb(42 34 48 / 0.12);
+  }
+}

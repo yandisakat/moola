@@ -1,0 +1,18 @@
+node_modules
+dist
+dev-dist
+coverage
+*.tsbuildinfo
+.DS_Store
+.env*
+# Real statements and the personal plan never get committed (spec §7, §9)
+fixtures/*
+!fixtures/README.md
+private/
+certs/
+
+# Machine-specific preview config (absolute paths)
+.claude/launch.json
+
+# Generated demo data (npm run demo:export)
+public/demo-plan.json
