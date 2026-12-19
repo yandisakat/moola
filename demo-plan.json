@@ -1,0 +1,2829 @@
+{
+  "version": 1,
+  "plan": {
+    "version": 1,
+    "accounts": [
+      {
+        "id": "capitec-main",
+        "name": "Capitec Main",
+        "bank": "capitec",
+        "type": "transactional",
+        "role": "fixed_payments",
+        "minBalanceHold": 5000,
+        "identifiers": [
+          "Sam S",
+          "SAM S"
+        ],
+        "balance": 50000,
+        "balanceDate": "2026-11-03"
+      },
+      {
+        "id": "capitec-savings",
+        "name": "Rainy Day",
+        "bank": "capitec",
+        "type": "savings_pot",
+        "role": "buffer",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "Rainy Day",
+          "Live Better"
+        ]
+      },
+      {
+        "id": "capitec-meds",
+        "name": "Medication pocket",
+        "bank": "capitec",
+        "type": "savings_pot",
+        "role": "medication_pocket",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "Medication"
+        ]
+      },
+      {
+        "id": "capitec-card",
+        "name": "Capitec Credit Card",
+        "bank": "capitec",
+        "type": "credit_card",
+        "role": "debt",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "Credit Card"
+        ],
+        "balance": -4500000,
+        "balanceDate": "2026-10-31"
+      },
+      {
+        "id": "gotyme",
+        "name": "GoTyme Current",
+        "bank": "gotyme",
+        "type": "transactional",
+        "role": "spending",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "S SAMPLE",
+          "S. SAMPLE",
+          "ShapID"
+        ],
+        "balance": 150000,
+        "balanceDate": "2026-11-03"
+      },
+      {
+        "id": "gs-events",
+        "name": "GoalSave events",
+        "bank": "gotyme",
+        "type": "savings_pot",
+        "role": "ceremonies",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "events"
+        ],
+        "balance": 400000,
+        "balanceDate": "2026-11-03"
+      },
+      {
+        "id": "gs-travel",
+        "name": "GoalSave travel",
+        "bank": "gotyme",
+        "type": "savings_pot",
+        "role": "goal",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "travel"
+        ]
+      },
+      {
+        "id": "gs-health",
+        "name": "GoalSave health fund",
+        "bank": "gotyme",
+        "type": "savings_pot",
+        "role": "sinking_fund",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "health fund",
+          "health"
+        ]
+      },
+      {
+        "id": "gs-pet",
+        "name": "GoalSave pet",
+        "bank": "gotyme",
+        "type": "savings_pot",
+        "role": "sinking_fund",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "pet"
+        ]
+      },
+      {
+        "id": "gs-gifts",
+        "name": "GoalSave gifts",
+        "bank": "gotyme",
+        "type": "savings_pot",
+        "role": "sinking_fund",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "gifts"
+        ]
+      },
+      {
+        "id": "gs-clothes",
+        "name": "GoalSave clothes",
+        "bank": "gotyme",
+        "type": "savings_pot",
+        "role": "sinking_fund",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "clothes"
+        ]
+      },
+      {
+        "id": "gs-subs",
+        "name": "GoalSave subs",
+        "bank": "gotyme",
+        "type": "savings_pot",
+        "role": "sinking_fund",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "subs"
+        ]
+      },
+      {
+        "id": "absa",
+        "name": "Absa ••0000",
+        "bank": "absa",
+        "type": "transactional",
+        "role": "unassigned",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "0000",
+          "Absa"
+        ]
+      },
+      {
+        "id": "african-bank",
+        "name": "African Bank",
+        "bank": "african_bank",
+        "type": "transactional",
+        "role": "unassigned",
+        "minBalanceHold": 0,
+        "identifiers": [
+          "African Bank"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "id": "a-rainy",
+        "name": "Rainy Day savings",
+        "kind": "cash",
+        "value": 1200000,
+        "valueDate": "2026-11-03",
+        "accountId": "capitec-savings",
+        "liquid": true
+      },
+      {
+        "id": "a-current",
+        "name": "GoTyme Current",
+        "kind": "cash",
+        "value": 150000,
+        "valueDate": "2026-11-03",
+        "accountId": "gotyme",
+        "liquid": true
+      },
+      {
+        "id": "a-tfsa",
+        "name": "Tax-free savings",
+        "kind": "investment",
+        "value": 4600000,
+        "valueDate": "2026-10-31",
+        "annualGrowth": 0.09,
+        "liquid": true
+      },
+      {
+        "id": "a-ra",
+        "name": "Retirement annuity",
+        "kind": "retirement",
+        "value": 12800000,
+        "valueDate": "2026-10-31",
+        "annualGrowth": 0.08,
+        "liquid": false
+      },
+      {
+        "id": "a-car",
+        "name": "Polo Vivo",
+        "kind": "vehicle",
+        "value": 16500000,
+        "valueDate": "2026-09-30",
+        "annualGrowth": -0.15,
+        "liquid": false
+      }
+    ],
+    "budgetLines": [
+      {
+        "id": "inc-salary",
+        "name": "Salary",
+        "block": "income",
+        "planned": 3750000,
+        "categoryIds": [
+          "salary"
+        ],
+        "accountId": "capitec-main",
+        "dueDay": 25
+      },
+      {
+        "id": "inc-side",
+        "name": "Tutoring",
+        "block": "income",
+        "planned": 40000,
+        "categoryIds": [
+          "income-other"
+        ],
+        "accountId": "capitec-main"
+      },
+      {
+        "id": "inc-gym",
+        "name": "Gym rebate",
+        "block": "income",
+        "planned": 10000,
+        "categoryIds": [
+          "refund"
+        ],
+        "accountId": "capitec-main"
+      },
+      {
+        "id": "b1-car",
+        "name": "Car",
+        "block": "fixed",
+        "planned": 600000,
+        "categoryIds": [
+          "car",
+          "car-insurance",
+          "tracking"
+        ],
+        "accountId": "capitec-main",
+        "parts": [
+          {
+            "name": "Instalment",
+            "amount": 500000
+          },
+          {
+            "name": "Insurance",
+            "amount": 80000
+          },
+          {
+            "name": "Tracker",
+            "amount": 20000
+          }
+        ]
+      },
+      {
+        "id": "b1-medical",
+        "name": "Medical aid",
+        "block": "fixed",
+        "planned": 150000,
+        "categoryIds": [
+          "medical-aid"
+        ],
+        "accountId": "capitec-main"
+      },
+      {
+        "id": "b1-gym",
+        "name": "Gym",
+        "block": "fixed",
+        "planned": 40000,
+        "categoryIds": [
+          "gym"
+        ],
+        "accountId": "capitec-main"
+      },
+      {
+        "id": "b1-family",
+        "name": "Family support",
+        "block": "fixed",
+        "planned": 200000,
+        "categoryIds": [
+          "family"
+        ],
+        "accountId": "capitec-main",
+        "dueDay": 24
+      },
+      {
+        "id": "b1-home",
+        "name": "Rent and water",
+        "block": "fixed",
+        "planned": 550000,
+        "categoryIds": [
+          "rent",
+          "water"
+        ],
+        "accountId": "capitec-main",
+        "parts": [
+          {
+            "name": "Rent",
+            "amount": 530000
+          },
+          {
+            "name": "Water",
+            "amount": 20000
+          }
+        ]
+      },
+      {
+        "id": "b1-cover",
+        "name": "Cover and phone",
+        "block": "fixed",
+        "planned": 110000,
+        "categoryIds": [
+          "life-cover",
+          "phone"
+        ],
+        "accountId": "capitec-main",
+        "parts": [
+          {
+            "name": "Life cover",
+            "amount": 60000
+          },
+          {
+            "name": "Funeral",
+            "amount": 20000
+          },
+          {
+            "name": "Phone",
+            "amount": 30000
+          }
+        ]
+      },
+      {
+        "id": "b1-subs",
+        "name": "Internet and subscriptions",
+        "block": "fixed",
+        "planned": 70000,
+        "categoryIds": [
+          "internet",
+          "subscriptions",
+          "streaming",
+          "shopping"
+        ],
+        "accountId": "capitec-main",
+        "parts": [
+          {
+            "name": "Fibre",
+            "amount": 50000
+          },
+          {
+            "name": "Streaming",
+            "amount": 15000
+          },
+          {
+            "name": "Delivery club",
+            "amount": 5000
+          }
+        ]
+      },
+      {
+        "id": "b1-ra",
+        "name": "Retirement annuity",
+        "block": "fixed",
+        "planned": 100000,
+        "categoryIds": [
+          "retirement"
+        ],
+        "accountId": "capitec-main"
+      },
+      {
+        "id": "b2-groceries",
+        "name": "Groceries",
+        "block": "variable",
+        "planned": 200000,
+        "categoryIds": [
+          "groceries"
+        ],
+        "accountId": "gotyme"
+      },
+      {
+        "id": "b2-fuel",
+        "name": "Fuel",
+        "block": "variable",
+        "planned": 180000,
+        "categoryIds": [
+          "fuel"
+        ],
+        "accountId": "gotyme"
+      },
+      {
+        "id": "b2-eating-out",
+        "name": "Eating out",
+        "block": "variable",
+        "planned": 60000,
+        "categoryIds": [
+          "restaurants",
+          "takeaways"
+        ],
+        "accountId": "gotyme",
+        "displayGroup": "Eating out"
+      },
+      {
+        "id": "b2-toiletries",
+        "name": "Toiletries",
+        "block": "variable",
+        "planned": 25000,
+        "categoryIds": [
+          "toiletries"
+        ],
+        "accountId": "gotyme"
+      },
+      {
+        "id": "b2-airtime",
+        "name": "Airtime",
+        "block": "variable",
+        "planned": 15000,
+        "categoryIds": [
+          "airtime"
+        ],
+        "accountId": "gotyme"
+      },
+      {
+        "id": "b2-electricity",
+        "name": "Electricity",
+        "block": "variable",
+        "planned": 20000,
+        "categoryIds": [
+          "electricity"
+        ],
+        "accountId": "gotyme"
+      },
+      {
+        "id": "b3-health",
+        "name": "Health fund",
+        "block": "sinking",
+        "planned": 120000,
+        "categoryIds": [
+          "medication",
+          "pharmacy",
+          "dietitian"
+        ],
+        "accountId": "gs-health"
+      },
+      {
+        "id": "b3-pet",
+        "name": "Pet",
+        "block": "sinking",
+        "planned": 50000,
+        "categoryIds": [],
+        "accountId": "gs-pet"
+      },
+      {
+        "id": "b3-gifts",
+        "name": "Gifts",
+        "block": "sinking",
+        "planned": 40000,
+        "categoryIds": [
+          "gifts"
+        ],
+        "accountId": "gs-gifts"
+      },
+      {
+        "id": "b3-clothes",
+        "name": "Clothes",
+        "block": "sinking",
+        "planned": 30000,
+        "categoryIds": [
+          "clothes"
+        ],
+        "accountId": "gs-clothes"
+      },
+      {
+        "id": "b3-subs",
+        "name": "Subs",
+        "block": "sinking",
+        "planned": 10000,
+        "categoryIds": [],
+        "accountId": "gs-subs"
+      }
+    ],
+    "scheduled": [
+      {
+        "id": "s-medical",
+        "name": "Medical aid",
+        "amount": 150000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 1,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "MEDSCHEME|MEDICAL AID",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "medical-aid",
+        "icon": "shield-plus"
+      },
+      {
+        "id": "s-gym",
+        "name": "Gym",
+        "amount": 40000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 1,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "GYM|VIRGIN|PLANET",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "gym",
+        "icon": "dumbbell"
+      },
+      {
+        "id": "s-tracker",
+        "name": "Tracker",
+        "amount": 20000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 1,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "TRACKER|CARTRACK",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "tracking",
+        "icon": "map-pin"
+      },
+      {
+        "id": "s-ra",
+        "name": "Retirement annuity",
+        "amount": 100000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 1,
+        "dayWindow": 0,
+        "recurrence": "monthly",
+        "matcher": "ALLAN GRAY|10X|RETIREMENT",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "activeFrom": "2026-12-01",
+        "categoryId": "retirement",
+        "icon": "piggy-bank"
+      },
+      {
+        "id": "s-streaming",
+        "name": "Streaming",
+        "amount": 15000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 3,
+        "dayWindow": 0,
+        "recurrence": "monthly",
+        "matcher": "NETFLIX|SHOWMAX",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "streaming",
+        "icon": "tv"
+      },
+      {
+        "id": "s-card",
+        "name": "Credit card",
+        "amount": 150000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 23,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "CREDIT CARD (REPAYMENT|PAYMENT)|CARD REPAYMENT",
+        "tolerance": 500,
+        "kind": "card_payment",
+        "categoryId": "credit-card",
+        "icon": "credit-card"
+      },
+      {
+        "id": "s-carfin",
+        "name": "Car finance",
+        "amount": 500000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 26,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "WESBANK|VEHICLE FIN",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "car",
+        "icon": "car"
+      },
+      {
+        "id": "s-carins",
+        "name": "Car insurance",
+        "amount": 80000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 26,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "OUTSURANCE|CAR INS",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "car-insurance",
+        "icon": "shield"
+      },
+      {
+        "id": "s-life",
+        "name": "Life cover",
+        "amount": 60000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 26,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "LIFE|OLD MUTUAL",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "life-cover",
+        "icon": "shield"
+      },
+      {
+        "id": "s-funeral",
+        "name": "Funeral cover",
+        "amount": 20000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 26,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "FUNERAL|AVBOB",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "life-cover",
+        "icon": "shield"
+      },
+      {
+        "id": "s-delivery",
+        "name": "Delivery club",
+        "amount": 5000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 26,
+        "dayWindow": 0,
+        "recurrence": "monthly",
+        "matcher": "TAKEALOT|CHECKERS SIXTY",
+        "tolerance": 500,
+        "kind": "debit_order",
+        "categoryId": "shopping",
+        "icon": "shopping-bag"
+      },
+      {
+        "id": "s-family",
+        "name": "Family support",
+        "amount": 200000,
+        "accountId": "capitec-main",
+        "dayOfMonth": 24,
+        "dayWindow": 1,
+        "recurrence": "monthly",
+        "matcher": "FAMILY|SAMPLE J",
+        "tolerance": 500,
+        "kind": "transfer",
+        "categoryId": "family",
+        "icon": "heart"
+      },
+      {
+        "id": "s-pen-0",
+        "name": "Prescription 1 mg pen",
+        "amount": 100000,
+        "accountId": "capitec-meds",
+        "date": "2026-12-02",
+        "recurrence": "once",
+        "matcher": "PHARM|DIS-?CHEM|CLICKS",
+        "tolerance": 5000,
+        "kind": "pen",
+        "categoryId": "prescription",
+        "icon": "syringe"
+      },
+      {
+        "id": "s-pen-1",
+        "name": "Prescription 2 mg pen",
+        "amount": 120000,
+        "accountId": "capitec-meds",
+        "date": "2026-12-30",
+        "recurrence": "once",
+        "matcher": "PHARM|DIS-?CHEM|CLICKS",
+        "tolerance": 5000,
+        "kind": "pen",
+        "categoryId": "prescription",
+        "icon": "syringe"
+      },
+      {
+        "id": "s-pen-2",
+        "name": "Prescription 3 mg pen",
+        "amount": 150000,
+        "accountId": "capitec-meds",
+        "date": "2027-01-27",
+        "recurrence": "once",
+        "matcher": "PHARM|DIS-?CHEM|CLICKS",
+        "tolerance": 5000,
+        "kind": "pen",
+        "categoryId": "prescription",
+        "icon": "syringe"
+      }
+    ],
+    "goals": [
+      {
+        "id": "g-ceremonies",
+        "name": "Ceremonies 2026",
+        "target": 1000000,
+        "targetDate": "2026-12-01",
+        "priority": 1,
+        "accountId": "gs-events",
+        "saved": 400000,
+        "kind": "save",
+        "altTargets": [
+          1000000,
+          1200000
+        ],
+        "notes": "Two family events"
+      },
+      {
+        "id": "g-card",
+        "name": "Credit card to R0",
+        "target": 4500000,
+        "targetDate": "2027-03-25",
+        "priority": 2,
+        "accountId": "capitec-card",
+        "saved": 0,
+        "kind": "debt"
+      },
+      {
+        "id": "g-emergency",
+        "name": "Emergency fund",
+        "target": 1500000,
+        "targetDate": "2027-12-31",
+        "priority": 3,
+        "saved": 0,
+        "kind": "save",
+        "notes": "Then R40,000 by end 2028."
+      },
+      {
+        "id": "g-house",
+        "name": "House deposit",
+        "target": 25000000,
+        "targetDate": "2027-12-31",
+        "priority": 4,
+        "saved": 0,
+        "kind": "save"
+      },
+      {
+        "id": "g-travel",
+        "name": "Trip abroad",
+        "target": 4000000,
+        "targetDate": "2028-05-31",
+        "priority": 5,
+        "accountId": "gs-travel",
+        "saved": 0,
+        "kind": "save"
+      },
+      {
+        "id": "g-emergency-2",
+        "name": "Emergency fund to R40,000",
+        "target": 2500000,
+        "targetDate": "2028-12-31",
+        "priority": 6,
+        "saved": 0,
+        "kind": "save",
+        "startsFrom": "2028-01-01"
+      },
+      {
+        "id": "g-ra",
+        "name": "RA",
+        "target": 100000,
+        "targetDate": "2029-12-31",
+        "priority": 7,
+        "saved": 0,
+        "monthly": 100000,
+        "kind": "contribution",
+        "notes": "From 1 Dec 2026."
+      }
+    ],
+    "debts": [
+      {
+        "id": "d-card",
+        "accountId": "capitec-card",
+        "name": "Capitec Credit Card",
+        "balance": 4500000,
+        "balanceDate": "2026-10-31",
+        "monthlyRate": 0.02,
+        "minPayment": 150000,
+        "paymentDay": 23
+      }
+    ],
+    "incomeEvents": [
+      {
+        "id": "i-nov-side",
+        "type": "other",
+        "amount": 30000,
+        "date": "2026-11-10",
+        "expected": true,
+        "accountId": "gotyme",
+        "note": "Expected before payday"
+      },
+      {
+        "id": "i-nov-refund",
+        "type": "refund",
+        "amount": 15000,
+        "date": "2026-11-10",
+        "expected": true,
+        "accountId": "gotyme",
+        "note": "Refund"
+      },
+      {
+        "id": "i-dec-allowance",
+        "type": "allowance",
+        "amount": 100000,
+        "date": "2026-12-24",
+        "expected": true,
+        "accountId": "capitec-main"
+      },
+      {
+        "id": "i-mar-bonus",
+        "type": "bonus",
+        "amount": 500000,
+        "date": "2027-03-25",
+        "expected": true,
+        "directedTo": "card",
+        "accountId": "capitec-main"
+      }
+    ],
+    "rules": {
+      "windfall": {
+        "priorityShare": 0.7,
+        "spendShare": 0.3,
+        "priorityOrder": [
+          "g-ceremonies",
+          "g-card",
+          "g-emergency",
+          "g-ra"
+        ]
+      },
+      "raise": {
+        "cardShare": 0.5,
+        "raShare": 0.3333333333333333,
+        "lifestyleShare": 0.16666666666666666
+      },
+      "shopping": {
+        "waitHoursOver": 100000,
+        "waitHours": 72,
+        "noShoppingAfterHour": 21
+      },
+      "card": {
+        "spendingAccountId": "gotyme",
+        "medicationCardAccountId": "capitec-main",
+        "creditCardAccountId": "capitec-card"
+      }
+    },
+    "merchantRules": [],
+    "projection": {
+      "startMonth": "2026-11-01",
+      "endMonth": "2029-12-01",
+      "cardStart": 4500000,
+      "cardRate": 0.02,
+      "cardMinPayment": 150000,
+      "pens": [
+        {
+          "date": "2026-12-02",
+          "amount": 100000
+        },
+        {
+          "date": "2026-12-30",
+          "amount": 120000
+        },
+        {
+          "date": "2027-01-27",
+          "amount": 150000
+        }
+      ],
+      "penOngoing": {
+        "amount": 150000,
+        "everyDays": 28
+      },
+      "decemberKeepBack": 80000
+    },
+    "december": {
+      "keepBack": 80000,
+      "decemberSpend": 300000,
+      "januarySpend": 150000
+    }
+  },
+  "transactions": [
+    {
+      "id": "demo-0000",
+      "accountId": "capitec-main",
+      "date": "2026-07-25",
+      "descriptionRaw": "SALARY ACME CORP",
+      "amount": 3750000,
+      "fee": 0,
+      "categoryId": "salary",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0029",
+      "accountId": "capitec-main",
+      "date": "2026-07-25",
+      "descriptionRaw": "TRANSFER TO S SAMPLE",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0030",
+      "accountId": "gotyme",
+      "date": "2026-07-25",
+      "descriptionRaw": "TRANSFER FROM SAM S",
+      "amount": 500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0001",
+      "accountId": "capitec-main",
+      "date": "2026-07-26",
+      "descriptionRaw": "INSTALMENT",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "car",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0004",
+      "accountId": "capitec-main",
+      "date": "2026-07-26",
+      "descriptionRaw": "MEDICAL AID",
+      "amount": -150000,
+      "fee": 0,
+      "categoryId": "medical-aid",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0005",
+      "accountId": "capitec-main",
+      "date": "2026-07-26",
+      "descriptionRaw": "GYM",
+      "amount": -40000,
+      "fee": 0,
+      "categoryId": "gym",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0007",
+      "accountId": "capitec-main",
+      "date": "2026-07-26",
+      "descriptionRaw": "RENT",
+      "amount": -530000,
+      "fee": 0,
+      "categoryId": "rent",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0009",
+      "accountId": "capitec-main",
+      "date": "2026-07-26",
+      "descriptionRaw": "LIFE COVER",
+      "amount": -60000,
+      "fee": 0,
+      "categoryId": "life-cover",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0012",
+      "accountId": "capitec-main",
+      "date": "2026-07-26",
+      "descriptionRaw": "FIBRE",
+      "amount": -50000,
+      "fee": 0,
+      "categoryId": "internet",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0015",
+      "accountId": "capitec-main",
+      "date": "2026-07-26",
+      "descriptionRaw": "RETIREMENT ANNUITY",
+      "amount": -100000,
+      "fee": 0,
+      "categoryId": "retirement",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0002",
+      "accountId": "capitec-main",
+      "date": "2026-07-27",
+      "descriptionRaw": "INSURANCE",
+      "amount": -80000,
+      "fee": 0,
+      "categoryId": "car-insurance",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0008",
+      "accountId": "capitec-main",
+      "date": "2026-07-27",
+      "descriptionRaw": "WATER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "water",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0010",
+      "accountId": "capitec-main",
+      "date": "2026-07-27",
+      "descriptionRaw": "FUNERAL",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0013",
+      "accountId": "capitec-main",
+      "date": "2026-07-27",
+      "descriptionRaw": "STREAMING",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "subscriptions",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0003",
+      "accountId": "capitec-main",
+      "date": "2026-07-28",
+      "descriptionRaw": "TRACKER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "tracking",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0011",
+      "accountId": "capitec-main",
+      "date": "2026-07-28",
+      "descriptionRaw": "PHONE",
+      "amount": -30000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0014",
+      "accountId": "capitec-main",
+      "date": "2026-07-28",
+      "descriptionRaw": "DELIVERY CLUB",
+      "amount": -5000,
+      "fee": 0,
+      "categoryId": "streaming",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0016",
+      "accountId": "gotyme",
+      "date": "2026-07-31",
+      "descriptionRaw": "CHECKERS HYPER",
+      "amount": -65000,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CHECKERS HYPER"
+    },
+    {
+      "id": "demo-0022",
+      "accountId": "gotyme",
+      "date": "2026-08-02",
+      "descriptionRaw": "UBER EATS",
+      "amount": -20667,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "UBER EATS"
+    },
+    {
+      "id": "demo-0020",
+      "accountId": "gotyme",
+      "date": "2026-08-04",
+      "descriptionRaw": "ENGEN QUICKSHOP",
+      "amount": -85000,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "ENGEN QUICKSHOP"
+    },
+    {
+      "id": "demo-0017",
+      "accountId": "gotyme",
+      "date": "2026-08-06",
+      "descriptionRaw": "WOOLWORTHS FOOD",
+      "amount": -65000,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "WOOLWORTHS FOOD"
+    },
+    {
+      "id": "demo-0023",
+      "accountId": "gotyme",
+      "date": "2026-08-10",
+      "descriptionRaw": "KFC",
+      "amount": -20667,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "KFC"
+    },
+    {
+      "id": "demo-0025",
+      "accountId": "gotyme",
+      "date": "2026-08-10",
+      "descriptionRaw": "OCEAN BASKET",
+      "amount": -28000,
+      "fee": 0,
+      "categoryId": "restaurants",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "OCEAN BASKET"
+    },
+    {
+      "id": "demo-0026",
+      "accountId": "gotyme",
+      "date": "2026-08-10",
+      "descriptionRaw": "CLICKS",
+      "amount": -12000,
+      "fee": 0,
+      "categoryId": "toiletries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CLICKS"
+    },
+    {
+      "id": "demo-0027",
+      "accountId": "gotyme",
+      "date": "2026-08-10",
+      "descriptionRaw": "VODACOM PREPAID",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "airtime",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "VODACOM PREPAID"
+    },
+    {
+      "id": "demo-0028",
+      "accountId": "gotyme",
+      "date": "2026-08-10",
+      "descriptionRaw": "PREPAID ELECTRICITY",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "electricity",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PREPAID ELECTRICITY"
+    },
+    {
+      "id": "demo-0018",
+      "accountId": "gotyme",
+      "date": "2026-08-13",
+      "descriptionRaw": "PICK N PAY",
+      "amount": -65000,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PICK N PAY"
+    },
+    {
+      "id": "demo-0021",
+      "accountId": "gotyme",
+      "date": "2026-08-15",
+      "descriptionRaw": "SHELL ULTRA CITY",
+      "amount": -85000,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHELL ULTRA CITY"
+    },
+    {
+      "id": "demo-0024",
+      "accountId": "gotyme",
+      "date": "2026-08-17",
+      "descriptionRaw": "DEBONAIRS PIZZA",
+      "amount": -20666,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "DEBONAIRS PIZZA"
+    },
+    {
+      "id": "demo-0019",
+      "accountId": "gotyme",
+      "date": "2026-08-19",
+      "descriptionRaw": "SHOPRITE",
+      "amount": -65000,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHOPRITE"
+    },
+    {
+      "id": "demo-0006",
+      "accountId": "capitec-main",
+      "date": "2026-08-24",
+      "descriptionRaw": "FAMILY SUPPORT",
+      "amount": -200000,
+      "fee": 0,
+      "categoryId": "family",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0031",
+      "accountId": "capitec-main",
+      "date": "2026-08-25",
+      "descriptionRaw": "SALARY ACME CORP",
+      "amount": 3750000,
+      "fee": 0,
+      "categoryId": "salary",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0060",
+      "accountId": "capitec-main",
+      "date": "2026-08-25",
+      "descriptionRaw": "TRANSFER TO S SAMPLE",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0061",
+      "accountId": "gotyme",
+      "date": "2026-08-25",
+      "descriptionRaw": "TRANSFER FROM SAM S",
+      "amount": 500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0032",
+      "accountId": "capitec-main",
+      "date": "2026-08-26",
+      "descriptionRaw": "INSTALMENT",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "car",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0035",
+      "accountId": "capitec-main",
+      "date": "2026-08-26",
+      "descriptionRaw": "MEDICAL AID",
+      "amount": -150000,
+      "fee": 0,
+      "categoryId": "medical-aid",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0036",
+      "accountId": "capitec-main",
+      "date": "2026-08-26",
+      "descriptionRaw": "GYM",
+      "amount": -40000,
+      "fee": 0,
+      "categoryId": "gym",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0038",
+      "accountId": "capitec-main",
+      "date": "2026-08-26",
+      "descriptionRaw": "RENT",
+      "amount": -530000,
+      "fee": 0,
+      "categoryId": "rent",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0040",
+      "accountId": "capitec-main",
+      "date": "2026-08-26",
+      "descriptionRaw": "LIFE COVER",
+      "amount": -60000,
+      "fee": 0,
+      "categoryId": "life-cover",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0043",
+      "accountId": "capitec-main",
+      "date": "2026-08-26",
+      "descriptionRaw": "FIBRE",
+      "amount": -50000,
+      "fee": 0,
+      "categoryId": "internet",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0046",
+      "accountId": "capitec-main",
+      "date": "2026-08-26",
+      "descriptionRaw": "RETIREMENT ANNUITY",
+      "amount": -100000,
+      "fee": 0,
+      "categoryId": "retirement",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0033",
+      "accountId": "capitec-main",
+      "date": "2026-08-27",
+      "descriptionRaw": "INSURANCE",
+      "amount": -80000,
+      "fee": 0,
+      "categoryId": "car-insurance",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0039",
+      "accountId": "capitec-main",
+      "date": "2026-08-27",
+      "descriptionRaw": "WATER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "water",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0041",
+      "accountId": "capitec-main",
+      "date": "2026-08-27",
+      "descriptionRaw": "FUNERAL",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0044",
+      "accountId": "capitec-main",
+      "date": "2026-08-27",
+      "descriptionRaw": "STREAMING",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "subscriptions",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0034",
+      "accountId": "capitec-main",
+      "date": "2026-08-28",
+      "descriptionRaw": "TRACKER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "tracking",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0042",
+      "accountId": "capitec-main",
+      "date": "2026-08-28",
+      "descriptionRaw": "PHONE",
+      "amount": -30000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0045",
+      "accountId": "capitec-main",
+      "date": "2026-08-28",
+      "descriptionRaw": "DELIVERY CLUB",
+      "amount": -5000,
+      "fee": 0,
+      "categoryId": "streaming",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0047",
+      "accountId": "gotyme",
+      "date": "2026-08-31",
+      "descriptionRaw": "CHECKERS HYPER",
+      "amount": -68750,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CHECKERS HYPER"
+    },
+    {
+      "id": "demo-0053",
+      "accountId": "gotyme",
+      "date": "2026-09-02",
+      "descriptionRaw": "UBER EATS",
+      "amount": -23333,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "UBER EATS"
+    },
+    {
+      "id": "demo-0051",
+      "accountId": "gotyme",
+      "date": "2026-09-04",
+      "descriptionRaw": "ENGEN QUICKSHOP",
+      "amount": -87500,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "ENGEN QUICKSHOP"
+    },
+    {
+      "id": "demo-0048",
+      "accountId": "gotyme",
+      "date": "2026-09-06",
+      "descriptionRaw": "WOOLWORTHS FOOD",
+      "amount": -68750,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "WOOLWORTHS FOOD"
+    },
+    {
+      "id": "demo-0054",
+      "accountId": "gotyme",
+      "date": "2026-09-10",
+      "descriptionRaw": "KFC",
+      "amount": -23333,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "KFC"
+    },
+    {
+      "id": "demo-0056",
+      "accountId": "gotyme",
+      "date": "2026-09-10",
+      "descriptionRaw": "OCEAN BASKET",
+      "amount": -25000,
+      "fee": 0,
+      "categoryId": "restaurants",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "OCEAN BASKET"
+    },
+    {
+      "id": "demo-0057",
+      "accountId": "gotyme",
+      "date": "2026-09-10",
+      "descriptionRaw": "CLICKS",
+      "amount": -14000,
+      "fee": 0,
+      "categoryId": "toiletries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CLICKS"
+    },
+    {
+      "id": "demo-0058",
+      "accountId": "gotyme",
+      "date": "2026-09-10",
+      "descriptionRaw": "VODACOM PREPAID",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "airtime",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "VODACOM PREPAID"
+    },
+    {
+      "id": "demo-0059",
+      "accountId": "gotyme",
+      "date": "2026-09-10",
+      "descriptionRaw": "PREPAID ELECTRICITY",
+      "amount": -21000,
+      "fee": 0,
+      "categoryId": "electricity",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PREPAID ELECTRICITY"
+    },
+    {
+      "id": "demo-0049",
+      "accountId": "gotyme",
+      "date": "2026-09-13",
+      "descriptionRaw": "PICK N PAY",
+      "amount": -68750,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PICK N PAY"
+    },
+    {
+      "id": "demo-0052",
+      "accountId": "gotyme",
+      "date": "2026-09-15",
+      "descriptionRaw": "SHELL ULTRA CITY",
+      "amount": -87500,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHELL ULTRA CITY"
+    },
+    {
+      "id": "demo-0055",
+      "accountId": "gotyme",
+      "date": "2026-09-17",
+      "descriptionRaw": "DEBONAIRS PIZZA",
+      "amount": -23334,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "DEBONAIRS PIZZA"
+    },
+    {
+      "id": "demo-0050",
+      "accountId": "gotyme",
+      "date": "2026-09-19",
+      "descriptionRaw": "SHOPRITE",
+      "amount": -68750,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHOPRITE"
+    },
+    {
+      "id": "demo-0037",
+      "accountId": "capitec-main",
+      "date": "2026-09-24",
+      "descriptionRaw": "FAMILY SUPPORT",
+      "amount": -200000,
+      "fee": 0,
+      "categoryId": "family",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0062",
+      "accountId": "capitec-main",
+      "date": "2026-09-25",
+      "descriptionRaw": "SALARY ACME CORP",
+      "amount": 3750000,
+      "fee": 0,
+      "categoryId": "salary",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0091",
+      "accountId": "capitec-main",
+      "date": "2026-09-25",
+      "descriptionRaw": "TRANSFER TO S SAMPLE",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0092",
+      "accountId": "gotyme",
+      "date": "2026-09-25",
+      "descriptionRaw": "TRANSFER FROM SAM S",
+      "amount": 500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0063",
+      "accountId": "capitec-main",
+      "date": "2026-09-26",
+      "descriptionRaw": "INSTALMENT",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "car",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0066",
+      "accountId": "capitec-main",
+      "date": "2026-09-26",
+      "descriptionRaw": "MEDICAL AID",
+      "amount": -150000,
+      "fee": 0,
+      "categoryId": "medical-aid",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0067",
+      "accountId": "capitec-main",
+      "date": "2026-09-26",
+      "descriptionRaw": "GYM",
+      "amount": -40000,
+      "fee": 0,
+      "categoryId": "gym",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0069",
+      "accountId": "capitec-main",
+      "date": "2026-09-26",
+      "descriptionRaw": "RENT",
+      "amount": -530000,
+      "fee": 0,
+      "categoryId": "rent",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0071",
+      "accountId": "capitec-main",
+      "date": "2026-09-26",
+      "descriptionRaw": "LIFE COVER",
+      "amount": -60000,
+      "fee": 0,
+      "categoryId": "life-cover",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0074",
+      "accountId": "capitec-main",
+      "date": "2026-09-26",
+      "descriptionRaw": "FIBRE",
+      "amount": -50000,
+      "fee": 0,
+      "categoryId": "internet",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0077",
+      "accountId": "capitec-main",
+      "date": "2026-09-26",
+      "descriptionRaw": "RETIREMENT ANNUITY",
+      "amount": -100000,
+      "fee": 0,
+      "categoryId": "retirement",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0064",
+      "accountId": "capitec-main",
+      "date": "2026-09-27",
+      "descriptionRaw": "INSURANCE",
+      "amount": -80000,
+      "fee": 0,
+      "categoryId": "car-insurance",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0070",
+      "accountId": "capitec-main",
+      "date": "2026-09-27",
+      "descriptionRaw": "WATER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "water",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0072",
+      "accountId": "capitec-main",
+      "date": "2026-09-27",
+      "descriptionRaw": "FUNERAL",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0075",
+      "accountId": "capitec-main",
+      "date": "2026-09-27",
+      "descriptionRaw": "STREAMING",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "subscriptions",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0065",
+      "accountId": "capitec-main",
+      "date": "2026-09-28",
+      "descriptionRaw": "TRACKER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "tracking",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0073",
+      "accountId": "capitec-main",
+      "date": "2026-09-28",
+      "descriptionRaw": "PHONE",
+      "amount": -30000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0076",
+      "accountId": "capitec-main",
+      "date": "2026-09-28",
+      "descriptionRaw": "DELIVERY CLUB",
+      "amount": -5000,
+      "fee": 0,
+      "categoryId": "streaming",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0078",
+      "accountId": "gotyme",
+      "date": "2026-10-01",
+      "descriptionRaw": "CHECKERS HYPER",
+      "amount": -72500,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CHECKERS HYPER"
+    },
+    {
+      "id": "demo-0084",
+      "accountId": "gotyme",
+      "date": "2026-10-03",
+      "descriptionRaw": "UBER EATS",
+      "amount": -26000,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "UBER EATS"
+    },
+    {
+      "id": "demo-0082",
+      "accountId": "gotyme",
+      "date": "2026-10-05",
+      "descriptionRaw": "ENGEN QUICKSHOP",
+      "amount": -84000,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "ENGEN QUICKSHOP"
+    },
+    {
+      "id": "demo-0079",
+      "accountId": "gotyme",
+      "date": "2026-10-07",
+      "descriptionRaw": "WOOLWORTHS FOOD",
+      "amount": -72500,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "WOOLWORTHS FOOD"
+    },
+    {
+      "id": "demo-0085",
+      "accountId": "gotyme",
+      "date": "2026-10-10",
+      "descriptionRaw": "KFC",
+      "amount": -26000,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "KFC"
+    },
+    {
+      "id": "demo-0087",
+      "accountId": "gotyme",
+      "date": "2026-10-10",
+      "descriptionRaw": "OCEAN BASKET",
+      "amount": -32000,
+      "fee": 0,
+      "categoryId": "restaurants",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "OCEAN BASKET"
+    },
+    {
+      "id": "demo-0088",
+      "accountId": "gotyme",
+      "date": "2026-10-10",
+      "descriptionRaw": "CLICKS",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "toiletries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CLICKS"
+    },
+    {
+      "id": "demo-0089",
+      "accountId": "gotyme",
+      "date": "2026-10-10",
+      "descriptionRaw": "VODACOM PREPAID",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "airtime",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "VODACOM PREPAID"
+    },
+    {
+      "id": "demo-0090",
+      "accountId": "gotyme",
+      "date": "2026-10-10",
+      "descriptionRaw": "PREPAID ELECTRICITY",
+      "amount": -19000,
+      "fee": 0,
+      "categoryId": "electricity",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PREPAID ELECTRICITY"
+    },
+    {
+      "id": "demo-0080",
+      "accountId": "gotyme",
+      "date": "2026-10-13",
+      "descriptionRaw": "PICK N PAY",
+      "amount": -72500,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PICK N PAY"
+    },
+    {
+      "id": "demo-0083",
+      "accountId": "gotyme",
+      "date": "2026-10-15",
+      "descriptionRaw": "SHELL ULTRA CITY",
+      "amount": -84000,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHELL ULTRA CITY"
+    },
+    {
+      "id": "demo-0086",
+      "accountId": "gotyme",
+      "date": "2026-10-18",
+      "descriptionRaw": "DEBONAIRS PIZZA",
+      "amount": -26000,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "DEBONAIRS PIZZA"
+    },
+    {
+      "id": "demo-0081",
+      "accountId": "gotyme",
+      "date": "2026-10-19",
+      "descriptionRaw": "SHOPRITE",
+      "amount": -72500,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHOPRITE"
+    },
+    {
+      "id": "demo-0068",
+      "accountId": "capitec-main",
+      "date": "2026-10-24",
+      "descriptionRaw": "FAMILY SUPPORT",
+      "amount": -200000,
+      "fee": 0,
+      "categoryId": "family",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0093",
+      "accountId": "capitec-main",
+      "date": "2026-10-25",
+      "descriptionRaw": "SALARY ACME CORP",
+      "amount": 3750000,
+      "fee": 0,
+      "categoryId": "salary",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0123",
+      "accountId": "capitec-main",
+      "date": "2026-10-25",
+      "descriptionRaw": "TRANSFER TO S SAMPLE",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0124",
+      "accountId": "gotyme",
+      "date": "2026-10-25",
+      "descriptionRaw": "TRANSFER FROM SAM S",
+      "amount": 500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0094",
+      "accountId": "capitec-main",
+      "date": "2026-10-26",
+      "descriptionRaw": "INSTALMENT",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "car",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0097",
+      "accountId": "capitec-main",
+      "date": "2026-10-26",
+      "descriptionRaw": "MEDICAL AID",
+      "amount": -150000,
+      "fee": 0,
+      "categoryId": "medical-aid",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0098",
+      "accountId": "capitec-main",
+      "date": "2026-10-26",
+      "descriptionRaw": "GYM",
+      "amount": -40000,
+      "fee": 0,
+      "categoryId": "gym",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0100",
+      "accountId": "capitec-main",
+      "date": "2026-10-26",
+      "descriptionRaw": "RENT",
+      "amount": -530000,
+      "fee": 0,
+      "categoryId": "rent",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0102",
+      "accountId": "capitec-main",
+      "date": "2026-10-26",
+      "descriptionRaw": "LIFE COVER",
+      "amount": -60000,
+      "fee": 0,
+      "categoryId": "life-cover",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0105",
+      "accountId": "capitec-main",
+      "date": "2026-10-26",
+      "descriptionRaw": "FIBRE",
+      "amount": -50000,
+      "fee": 0,
+      "categoryId": "internet",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0108",
+      "accountId": "capitec-main",
+      "date": "2026-10-26",
+      "descriptionRaw": "RETIREMENT ANNUITY",
+      "amount": -100000,
+      "fee": 0,
+      "categoryId": "retirement",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0095",
+      "accountId": "capitec-main",
+      "date": "2026-10-27",
+      "descriptionRaw": "INSURANCE",
+      "amount": -80000,
+      "fee": 0,
+      "categoryId": "car-insurance",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0101",
+      "accountId": "capitec-main",
+      "date": "2026-10-27",
+      "descriptionRaw": "WATER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "water",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0103",
+      "accountId": "capitec-main",
+      "date": "2026-10-27",
+      "descriptionRaw": "FUNERAL",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0106",
+      "accountId": "capitec-main",
+      "date": "2026-10-27",
+      "descriptionRaw": "STREAMING",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "subscriptions",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0096",
+      "accountId": "capitec-main",
+      "date": "2026-10-28",
+      "descriptionRaw": "TRACKER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "tracking",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0104",
+      "accountId": "capitec-main",
+      "date": "2026-10-28",
+      "descriptionRaw": "PHONE",
+      "amount": -30000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0107",
+      "accountId": "capitec-main",
+      "date": "2026-10-28",
+      "descriptionRaw": "DELIVERY CLUB",
+      "amount": -5000,
+      "fee": 0,
+      "categoryId": "streaming",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0109",
+      "accountId": "gotyme",
+      "date": "2026-10-31",
+      "descriptionRaw": "CHECKERS HYPER",
+      "amount": -76250,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CHECKERS HYPER"
+    },
+    {
+      "id": "demo-0115",
+      "accountId": "gotyme",
+      "date": "2026-11-02",
+      "descriptionRaw": "UBER EATS",
+      "amount": -10000,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "UBER EATS"
+    },
+    {
+      "id": "demo-0113",
+      "accountId": "gotyme",
+      "date": "2026-11-04",
+      "descriptionRaw": "ENGEN QUICKSHOP",
+      "amount": -86000,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "ENGEN QUICKSHOP"
+    },
+    {
+      "id": "demo-0110",
+      "accountId": "gotyme",
+      "date": "2026-11-06",
+      "descriptionRaw": "WOOLWORTHS FOOD",
+      "amount": -76250,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "WOOLWORTHS FOOD"
+    },
+    {
+      "id": "demo-0116",
+      "accountId": "gotyme",
+      "date": "2026-11-10",
+      "descriptionRaw": "KFC",
+      "amount": -10000,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "KFC"
+    },
+    {
+      "id": "demo-0118",
+      "accountId": "gotyme",
+      "date": "2026-11-10",
+      "descriptionRaw": "OCEAN BASKET",
+      "amount": -18000,
+      "fee": 0,
+      "categoryId": "restaurants",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "OCEAN BASKET"
+    },
+    {
+      "id": "demo-0119",
+      "accountId": "gotyme",
+      "date": "2026-11-10",
+      "descriptionRaw": "CLICKS",
+      "amount": -13000,
+      "fee": 0,
+      "categoryId": "toiletries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CLICKS"
+    },
+    {
+      "id": "demo-0120",
+      "accountId": "gotyme",
+      "date": "2026-11-10",
+      "descriptionRaw": "VODACOM PREPAID",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "airtime",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "VODACOM PREPAID"
+    },
+    {
+      "id": "demo-0121",
+      "accountId": "gotyme",
+      "date": "2026-11-10",
+      "descriptionRaw": "PREPAID ELECTRICITY",
+      "amount": -20500,
+      "fee": 0,
+      "categoryId": "electricity",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PREPAID ELECTRICITY"
+    },
+    {
+      "id": "demo-0122",
+      "accountId": "gotyme",
+      "date": "2026-11-10",
+      "descriptionRaw": "STER KINEKOR",
+      "amount": -45000,
+      "fee": 0,
+      "categoryId": "outings",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "STER KINEKOR"
+    },
+    {
+      "id": "demo-0111",
+      "accountId": "gotyme",
+      "date": "2026-11-13",
+      "descriptionRaw": "PICK N PAY",
+      "amount": -76250,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PICK N PAY"
+    },
+    {
+      "id": "demo-0114",
+      "accountId": "gotyme",
+      "date": "2026-11-15",
+      "descriptionRaw": "SHELL ULTRA CITY",
+      "amount": -86000,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHELL ULTRA CITY"
+    },
+    {
+      "id": "demo-0117",
+      "accountId": "gotyme",
+      "date": "2026-11-17",
+      "descriptionRaw": "DEBONAIRS PIZZA",
+      "amount": -10000,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "DEBONAIRS PIZZA"
+    },
+    {
+      "id": "demo-0112",
+      "accountId": "gotyme",
+      "date": "2026-11-19",
+      "descriptionRaw": "SHOPRITE",
+      "amount": -76250,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHOPRITE"
+    },
+    {
+      "id": "demo-0099",
+      "accountId": "capitec-main",
+      "date": "2026-11-24",
+      "descriptionRaw": "FAMILY SUPPORT",
+      "amount": -200000,
+      "fee": 0,
+      "categoryId": "family",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0125",
+      "accountId": "capitec-main",
+      "date": "2026-11-25",
+      "descriptionRaw": "SALARY ACME CORP",
+      "amount": 3750000,
+      "fee": 0,
+      "categoryId": "salary",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0153",
+      "accountId": "capitec-main",
+      "date": "2026-11-25",
+      "descriptionRaw": "TRANSFER TO S SAMPLE",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0154",
+      "accountId": "gotyme",
+      "date": "2026-11-25",
+      "descriptionRaw": "TRANSFER FROM SAM S",
+      "amount": 500000,
+      "fee": 0,
+      "categoryId": "transfer",
+      "isTransfer": true,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0126",
+      "accountId": "capitec-main",
+      "date": "2026-11-26",
+      "descriptionRaw": "INSTALMENT",
+      "amount": -500000,
+      "fee": 0,
+      "categoryId": "car",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0129",
+      "accountId": "capitec-main",
+      "date": "2026-11-26",
+      "descriptionRaw": "MEDICAL AID",
+      "amount": -150000,
+      "fee": 0,
+      "categoryId": "medical-aid",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0130",
+      "accountId": "capitec-main",
+      "date": "2026-11-26",
+      "descriptionRaw": "GYM",
+      "amount": -40000,
+      "fee": 0,
+      "categoryId": "gym",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0131",
+      "accountId": "capitec-main",
+      "date": "2026-11-26",
+      "descriptionRaw": "RENT",
+      "amount": -530000,
+      "fee": 0,
+      "categoryId": "rent",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0133",
+      "accountId": "capitec-main",
+      "date": "2026-11-26",
+      "descriptionRaw": "LIFE COVER",
+      "amount": -60000,
+      "fee": 0,
+      "categoryId": "life-cover",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0136",
+      "accountId": "capitec-main",
+      "date": "2026-11-26",
+      "descriptionRaw": "FIBRE",
+      "amount": -50000,
+      "fee": 0,
+      "categoryId": "internet",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0139",
+      "accountId": "capitec-main",
+      "date": "2026-11-26",
+      "descriptionRaw": "RETIREMENT ANNUITY",
+      "amount": -100000,
+      "fee": 0,
+      "categoryId": "retirement",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0127",
+      "accountId": "capitec-main",
+      "date": "2026-11-27",
+      "descriptionRaw": "INSURANCE",
+      "amount": -80000,
+      "fee": 0,
+      "categoryId": "car-insurance",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0132",
+      "accountId": "capitec-main",
+      "date": "2026-11-27",
+      "descriptionRaw": "WATER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "water",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0134",
+      "accountId": "capitec-main",
+      "date": "2026-11-27",
+      "descriptionRaw": "FUNERAL",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0137",
+      "accountId": "capitec-main",
+      "date": "2026-11-27",
+      "descriptionRaw": "STREAMING",
+      "amount": -15000,
+      "fee": 0,
+      "categoryId": "subscriptions",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0128",
+      "accountId": "capitec-main",
+      "date": "2026-11-28",
+      "descriptionRaw": "TRACKER",
+      "amount": -20000,
+      "fee": 0,
+      "categoryId": "tracking",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0135",
+      "accountId": "capitec-main",
+      "date": "2026-11-28",
+      "descriptionRaw": "PHONE",
+      "amount": -30000,
+      "fee": 0,
+      "categoryId": "phone",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0138",
+      "accountId": "capitec-main",
+      "date": "2026-11-28",
+      "descriptionRaw": "DELIVERY CLUB",
+      "amount": -5000,
+      "fee": 0,
+      "categoryId": "streaming",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule"
+    },
+    {
+      "id": "demo-0140",
+      "accountId": "gotyme",
+      "date": "2026-11-30",
+      "descriptionRaw": "CHECKERS HYPER",
+      "amount": -35000,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CHECKERS HYPER"
+    },
+    {
+      "id": "demo-0146",
+      "accountId": "gotyme",
+      "date": "2026-12-01",
+      "descriptionRaw": "UBER EATS",
+      "amount": -4667,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "UBER EATS"
+    },
+    {
+      "id": "demo-0144",
+      "accountId": "gotyme",
+      "date": "2026-12-03",
+      "descriptionRaw": "ENGEN QUICKSHOP",
+      "amount": -40000,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "ENGEN QUICKSHOP"
+    },
+    {
+      "id": "demo-0141",
+      "accountId": "gotyme",
+      "date": "2026-12-05",
+      "descriptionRaw": "WOOLWORTHS FOOD",
+      "amount": -35000,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "WOOLWORTHS FOOD"
+    },
+    {
+      "id": "demo-0147",
+      "accountId": "gotyme",
+      "date": "2026-12-08",
+      "descriptionRaw": "KFC",
+      "amount": -4667,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "KFC"
+    },
+    {
+      "id": "demo-0149",
+      "accountId": "gotyme",
+      "date": "2026-12-08",
+      "descriptionRaw": "OCEAN BASKET",
+      "amount": -9000,
+      "fee": 0,
+      "categoryId": "restaurants",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "OCEAN BASKET"
+    },
+    {
+      "id": "demo-0150",
+      "accountId": "gotyme",
+      "date": "2026-12-08",
+      "descriptionRaw": "CLICKS",
+      "amount": -6000,
+      "fee": 0,
+      "categoryId": "toiletries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "CLICKS"
+    },
+    {
+      "id": "demo-0151",
+      "accountId": "gotyme",
+      "date": "2026-12-08",
+      "descriptionRaw": "VODACOM PREPAID",
+      "amount": -7500,
+      "fee": 0,
+      "categoryId": "airtime",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "VODACOM PREPAID"
+    },
+    {
+      "id": "demo-0152",
+      "accountId": "gotyme",
+      "date": "2026-12-08",
+      "descriptionRaw": "PREPAID ELECTRICITY",
+      "amount": -10000,
+      "fee": 0,
+      "categoryId": "electricity",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PREPAID ELECTRICITY"
+    },
+    {
+      "id": "demo-0142",
+      "accountId": "gotyme",
+      "date": "2026-12-10",
+      "descriptionRaw": "PICK N PAY",
+      "amount": -35000,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "PICK N PAY"
+    },
+    {
+      "id": "demo-0145",
+      "accountId": "gotyme",
+      "date": "2026-12-12",
+      "descriptionRaw": "SHELL ULTRA CITY",
+      "amount": -40000,
+      "fee": 0,
+      "categoryId": "fuel",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHELL ULTRA CITY"
+    },
+    {
+      "id": "demo-0148",
+      "accountId": "gotyme",
+      "date": "2026-12-14",
+      "descriptionRaw": "DEBONAIRS PIZZA",
+      "amount": -4666,
+      "fee": 0,
+      "categoryId": "takeaways",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "DEBONAIRS PIZZA"
+    },
+    {
+      "id": "demo-0143",
+      "accountId": "gotyme",
+      "date": "2026-12-15",
+      "descriptionRaw": "SHOPRITE",
+      "amount": -35000,
+      "fee": 0,
+      "categoryId": "groceries",
+      "isTransfer": false,
+      "source": "csv",
+      "categorisedBy": "rule",
+      "merchant": "SHOPRITE"
+    }
+  ]
+}
