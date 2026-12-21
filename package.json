@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Moola: a local-first pay-cycle budget, projection and course-correction app.",
   "engines": {
-    "node": ">=20.19"
+    "node": ">=22"
   },
   "scripts": {
     "dev": "npm run demo:export && vite",
